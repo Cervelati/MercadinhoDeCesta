@@ -31,6 +31,8 @@
             lblTotall = new Label();
             lblValorTotal = new Label();
             label2 = new Label();
+            btnCredito = new Button();
+            btnDebito = new Button();
             SuspendLayout();
             // 
             // lblTotall
@@ -69,12 +71,40 @@
             label2.Text = "Carrinho:";
             label2.TextAlign = ContentAlignment.MiddleCenter;
             // 
+            // btnCredito
+            // 
+            btnCredito.BackColor = Color.DodgerBlue;
+            btnCredito.Font = new Font("Cascadia Code", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnCredito.ForeColor = SystemColors.ControlLightLight;
+            btnCredito.Location = new Point(34, 212);
+            btnCredito.Name = "btnCredito";
+            btnCredito.Size = new Size(197, 76);
+            btnCredito.TabIndex = 3;
+            btnCredito.Text = "Cartão de Crédito";
+            btnCredito.UseVisualStyleBackColor = false;
+            btnCredito.Click += btnCredito_Click;
+            // 
+            // btnDebito
+            // 
+            btnDebito.BackColor = Color.DodgerBlue;
+            btnDebito.Font = new Font("Cascadia Code", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnDebito.ForeColor = SystemColors.ControlLightLight;
+            btnDebito.Location = new Point(328, 212);
+            btnDebito.Name = "btnDebito";
+            btnDebito.Size = new Size(197, 76);
+            btnDebito.TabIndex = 4;
+            btnDebito.Text = "Cartão de Débito";
+            btnDebito.UseVisualStyleBackColor = false;
+            btnDebito.Click += btnDebito_Click;
+            // 
             // Checkout
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ControlDarkDark;
             ClientSize = new Size(607, 478);
+            Controls.Add(btnDebito);
+            Controls.Add(btnCredito);
             Controls.Add(label2);
             Controls.Add(lblValorTotal);
             Controls.Add(lblTotall);
@@ -92,5 +122,7 @@
         private Label lblTotall;
         public Label lblValorTotal;
         private Label label2;
+        private Button btnCredito;
+        private Button btnDebito;
     }
 }

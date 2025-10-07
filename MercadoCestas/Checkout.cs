@@ -27,6 +27,22 @@ namespace MercadoCestas
 
         }
 
+        private void btnCredito_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Cartao cartao = new Cartao(lblValorTotal.Text);
+            cartao.ShowDialog();
+            lblTotall.Text = "";
+        }
+
+        private void btnDebito_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Cartao cartao = new Cartao(lblValorTotal.Text);
+            cartao.ShowDialog();
+            lblTotall.Text = "";
+        }
+
         public string ValorTotal
         {
             get => lblValorTotal.Text;

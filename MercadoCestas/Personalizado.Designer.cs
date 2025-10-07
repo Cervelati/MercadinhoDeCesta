@@ -56,6 +56,18 @@
             nmcBolachaRecheada = new NumericUpDown();
             button2 = new Button();
             txtTotal1 = new TextBox();
+            lblValorArroz = new Label();
+            lblValorSal = new Label();
+            lblValorPasta = new Label();
+            lblValorAcucar = new Label();
+            lblValorCafe = new Label();
+            lblValorFarinha = new Label();
+            lblValorOleo = new Label();
+            lblValorFeijao = new Label();
+            lblValorMacarrao = new Label();
+            lblValorBiscoito = new Label();
+            lblValorFarofa = new Label();
+            lblValorBolacha = new Label();
             ((System.ComponentModel.ISupportInitialize)nmcArroz).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nmcFeijao).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nmcOleo).BeginInit();
@@ -230,7 +242,7 @@
             // 
             // nmcArroz
             // 
-            nmcArroz.Location = new Point(292, 68);
+            nmcArroz.Location = new Point(573, 68);
             nmcArroz.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcArroz.Name = "nmcArroz";
             nmcArroz.Size = new Size(99, 23);
@@ -239,47 +251,52 @@
             // 
             // nmcFeijao
             // 
-            nmcFeijao.Location = new Point(293, 101);
+            nmcFeijao.Location = new Point(573, 101);
             nmcFeijao.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcFeijao.Name = "nmcFeijao";
             nmcFeijao.Size = new Size(98, 23);
             nmcFeijao.TabIndex = 14;
+            nmcFeijao.ValueChanged += nmcFeijao_ValueChanged;
             // 
             // nmcOleo
             // 
-            nmcOleo.Location = new Point(293, 134);
+            nmcOleo.Location = new Point(573, 134);
             nmcOleo.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcOleo.Name = "nmcOleo";
             nmcOleo.Size = new Size(98, 23);
             nmcOleo.TabIndex = 15;
+            nmcOleo.ValueChanged += nmcOleo_ValueChanged;
             // 
             // nmcFarinha
             // 
-            nmcFarinha.Location = new Point(292, 167);
+            nmcFarinha.Location = new Point(572, 167);
             nmcFarinha.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcFarinha.Name = "nmcFarinha";
             nmcFarinha.Size = new Size(99, 23);
             nmcFarinha.TabIndex = 16;
+            nmcFarinha.ValueChanged += nmcFarinha_ValueChanged;
             // 
             // nmcCafe
             // 
-            nmcCafe.Location = new Point(292, 200);
+            nmcCafe.Location = new Point(573, 200);
             nmcCafe.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcCafe.Name = "nmcCafe";
             nmcCafe.Size = new Size(99, 23);
             nmcCafe.TabIndex = 17;
+            nmcCafe.ValueChanged += nmcCafe_ValueChanged;
             // 
             // nmcAcucar
             // 
-            nmcAcucar.Location = new Point(292, 233);
+            nmcAcucar.Location = new Point(572, 233);
             nmcAcucar.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcAcucar.Name = "nmcAcucar";
             nmcAcucar.Size = new Size(99, 23);
             nmcAcucar.TabIndex = 18;
+            nmcAcucar.ValueChanged += nmcAcucar_ValueChanged_1;
             // 
             // nmcSal
             // 
-            nmcSal.Location = new Point(292, 266);
+            nmcSal.Location = new Point(572, 266);
             nmcSal.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcSal.Name = "nmcSal";
             nmcSal.Size = new Size(99, 23);
@@ -288,39 +305,43 @@
             // 
             // nmcPasta
             // 
-            nmcPasta.Location = new Point(292, 299);
+            nmcPasta.Location = new Point(572, 299);
             nmcPasta.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcPasta.Name = "nmcPasta";
             nmcPasta.Size = new Size(99, 23);
             nmcPasta.TabIndex = 20;
+            nmcPasta.ValueChanged += nmcPasta_ValueChanged;
             // 
             // nmcMacarrao
             // 
-            nmcMacarrao.Location = new Point(292, 332);
+            nmcMacarrao.Location = new Point(572, 332);
             nmcMacarrao.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcMacarrao.Name = "nmcMacarrao";
             nmcMacarrao.Size = new Size(99, 23);
             nmcMacarrao.TabIndex = 21;
+            nmcMacarrao.ValueChanged += nmcMacarrao_ValueChanged;
             // 
             // nmcBiscoitoSal
             // 
-            nmcBiscoitoSal.Location = new Point(292, 365);
+            nmcBiscoitoSal.Location = new Point(572, 365);
             nmcBiscoitoSal.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcBiscoitoSal.Name = "nmcBiscoitoSal";
             nmcBiscoitoSal.Size = new Size(99, 23);
             nmcBiscoitoSal.TabIndex = 22;
+            nmcBiscoitoSal.ValueChanged += nmcBiscoitoSal_ValueChanged;
             // 
             // nmcFarofa
             // 
-            nmcFarofa.Location = new Point(293, 398);
+            nmcFarofa.Location = new Point(572, 398);
             nmcFarofa.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcFarofa.Name = "nmcFarofa";
             nmcFarofa.Size = new Size(98, 23);
             nmcFarofa.TabIndex = 23;
+            nmcFarofa.ValueChanged += nmcFarofa_ValueChanged;
             // 
             // nmcBolachaRecheada
             // 
-            nmcBolachaRecheada.Location = new Point(293, 431);
+            nmcBolachaRecheada.Location = new Point(572, 431);
             nmcBolachaRecheada.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             nmcBolachaRecheada.Name = "nmcBolachaRecheada";
             nmcBolachaRecheada.Size = new Size(98, 23);
@@ -347,6 +368,165 @@
             txtTotal1.Size = new Size(248, 23);
             txtTotal1.TabIndex = 26;
             // 
+            // lblValorArroz
+            // 
+            lblValorArroz.BackColor = Color.MidnightBlue;
+            lblValorArroz.BorderStyle = BorderStyle.FixedSingle;
+            lblValorArroz.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorArroz.ForeColor = SystemColors.ControlLightLight;
+            lblValorArroz.Location = new Point(307, 68);
+            lblValorArroz.Name = "lblValorArroz";
+            lblValorArroz.Size = new Size(209, 33);
+            lblValorArroz.TabIndex = 27;
+            lblValorArroz.Text = "R$ 15,00";
+            lblValorArroz.TextAlign = ContentAlignment.MiddleCenter;
+            lblValorArroz.Click += lblValorArroz_Click;
+            // 
+            // lblValorSal
+            // 
+            lblValorSal.BackColor = Color.MidnightBlue;
+            lblValorSal.BorderStyle = BorderStyle.FixedSingle;
+            lblValorSal.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorSal.ForeColor = SystemColors.ControlLightLight;
+            lblValorSal.Location = new Point(307, 266);
+            lblValorSal.Name = "lblValorSal";
+            lblValorSal.Size = new Size(209, 33);
+            lblValorSal.TabIndex = 28;
+            lblValorSal.Text = "R$ 3,00";
+            lblValorSal.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblValorPasta
+            // 
+            lblValorPasta.BackColor = Color.MidnightBlue;
+            lblValorPasta.BorderStyle = BorderStyle.FixedSingle;
+            lblValorPasta.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorPasta.ForeColor = SystemColors.ControlLightLight;
+            lblValorPasta.Location = new Point(307, 299);
+            lblValorPasta.Name = "lblValorPasta";
+            lblValorPasta.Size = new Size(209, 33);
+            lblValorPasta.TabIndex = 29;
+            lblValorPasta.Text = "R$ 4,00";
+            lblValorPasta.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblValorAcucar
+            // 
+            lblValorAcucar.BackColor = Color.MidnightBlue;
+            lblValorAcucar.BorderStyle = BorderStyle.FixedSingle;
+            lblValorAcucar.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorAcucar.ForeColor = SystemColors.ControlLightLight;
+            lblValorAcucar.Location = new Point(307, 233);
+            lblValorAcucar.Name = "lblValorAcucar";
+            lblValorAcucar.Size = new Size(209, 33);
+            lblValorAcucar.TabIndex = 30;
+            lblValorAcucar.Text = "R$ 10,00";
+            lblValorAcucar.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblValorCafe
+            // 
+            lblValorCafe.BackColor = Color.MidnightBlue;
+            lblValorCafe.BorderStyle = BorderStyle.FixedSingle;
+            lblValorCafe.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorCafe.ForeColor = SystemColors.ControlLightLight;
+            lblValorCafe.Location = new Point(307, 200);
+            lblValorCafe.Name = "lblValorCafe";
+            lblValorCafe.Size = new Size(209, 33);
+            lblValorCafe.TabIndex = 31;
+            lblValorCafe.Text = "R$ 25,00";
+            lblValorCafe.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblValorFarinha
+            // 
+            lblValorFarinha.BackColor = Color.MidnightBlue;
+            lblValorFarinha.BorderStyle = BorderStyle.FixedSingle;
+            lblValorFarinha.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorFarinha.ForeColor = SystemColors.ControlLightLight;
+            lblValorFarinha.Location = new Point(307, 167);
+            lblValorFarinha.Name = "lblValorFarinha";
+            lblValorFarinha.Size = new Size(209, 33);
+            lblValorFarinha.TabIndex = 32;
+            lblValorFarinha.Text = "R$ 8,00";
+            lblValorFarinha.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblValorOleo
+            // 
+            lblValorOleo.BackColor = Color.MidnightBlue;
+            lblValorOleo.BorderStyle = BorderStyle.FixedSingle;
+            lblValorOleo.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorOleo.ForeColor = SystemColors.ControlLightLight;
+            lblValorOleo.Location = new Point(307, 134);
+            lblValorOleo.Name = "lblValorOleo";
+            lblValorOleo.Size = new Size(209, 33);
+            lblValorOleo.TabIndex = 33;
+            lblValorOleo.Text = "R$ 8,00";
+            lblValorOleo.TextAlign = ContentAlignment.MiddleCenter;
+            lblValorOleo.Click += lblValorOleo_Click;
+            // 
+            // lblValorFeijao
+            // 
+            lblValorFeijao.BackColor = Color.MidnightBlue;
+            lblValorFeijao.BorderStyle = BorderStyle.FixedSingle;
+            lblValorFeijao.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorFeijao.ForeColor = SystemColors.ControlLightLight;
+            lblValorFeijao.Location = new Point(307, 101);
+            lblValorFeijao.Name = "lblValorFeijao";
+            lblValorFeijao.Size = new Size(209, 33);
+            lblValorFeijao.TabIndex = 34;
+            lblValorFeijao.Text = "R$ 7,00";
+            lblValorFeijao.TextAlign = ContentAlignment.MiddleCenter;
+            lblValorFeijao.Click += lblValorFeijao_Click;
+            // 
+            // lblValorMacarrao
+            // 
+            lblValorMacarrao.BackColor = Color.MidnightBlue;
+            lblValorMacarrao.BorderStyle = BorderStyle.FixedSingle;
+            lblValorMacarrao.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorMacarrao.ForeColor = SystemColors.ControlLightLight;
+            lblValorMacarrao.Location = new Point(307, 332);
+            lblValorMacarrao.Name = "lblValorMacarrao";
+            lblValorMacarrao.Size = new Size(209, 33);
+            lblValorMacarrao.TabIndex = 35;
+            lblValorMacarrao.Text = "R$5,00";
+            lblValorMacarrao.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblValorBiscoito
+            // 
+            lblValorBiscoito.BackColor = Color.MidnightBlue;
+            lblValorBiscoito.BorderStyle = BorderStyle.FixedSingle;
+            lblValorBiscoito.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorBiscoito.ForeColor = SystemColors.ControlLightLight;
+            lblValorBiscoito.Location = new Point(307, 365);
+            lblValorBiscoito.Name = "lblValorBiscoito";
+            lblValorBiscoito.Size = new Size(209, 33);
+            lblValorBiscoito.TabIndex = 36;
+            lblValorBiscoito.Text = "R$ 6,00";
+            lblValorBiscoito.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblValorFarofa
+            // 
+            lblValorFarofa.BackColor = Color.MidnightBlue;
+            lblValorFarofa.BorderStyle = BorderStyle.FixedSingle;
+            lblValorFarofa.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorFarofa.ForeColor = SystemColors.ControlLightLight;
+            lblValorFarofa.Location = new Point(307, 398);
+            lblValorFarofa.Name = "lblValorFarofa";
+            lblValorFarofa.Size = new Size(209, 33);
+            lblValorFarofa.TabIndex = 37;
+            lblValorFarofa.Text = "R$ 4,00";
+            lblValorFarofa.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblValorBolacha
+            // 
+            lblValorBolacha.BackColor = Color.MidnightBlue;
+            lblValorBolacha.BorderStyle = BorderStyle.FixedSingle;
+            lblValorBolacha.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblValorBolacha.ForeColor = SystemColors.ControlLightLight;
+            lblValorBolacha.Location = new Point(307, 431);
+            lblValorBolacha.Name = "lblValorBolacha";
+            lblValorBolacha.Size = new Size(209, 33);
+            lblValorBolacha.TabIndex = 38;
+            lblValorBolacha.Text = "R$ 5,00";
+            lblValorBolacha.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // Personalizado
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -354,6 +534,18 @@
             BackColor = SystemColors.ActiveCaption;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             ClientSize = new Size(835, 564);
+            Controls.Add(lblValorBolacha);
+            Controls.Add(lblValorFarofa);
+            Controls.Add(lblValorBiscoito);
+            Controls.Add(lblValorMacarrao);
+            Controls.Add(lblValorFeijao);
+            Controls.Add(lblValorOleo);
+            Controls.Add(lblValorFarinha);
+            Controls.Add(lblValorCafe);
+            Controls.Add(lblValorAcucar);
+            Controls.Add(lblValorPasta);
+            Controls.Add(lblValorSal);
+            Controls.Add(lblValorArroz);
             Controls.Add(txtTotal1);
             Controls.Add(button2);
             Controls.Add(nmcBolachaRecheada);
@@ -432,5 +624,17 @@
         private NumericUpDown nmcBolachaRecheada;
         private Button button2;
         private TextBox txtTotal1;
+        private Label lblValorArroz;
+        private Label lblValorSal;
+        private Label lblValorPasta;
+        private Label lblValorAcucar;
+        private Label lblValorCafe;
+        private Label lblValorFarinha;
+        private Label lblValorOleo;
+        private Label lblValorFeijao;
+        private Label lblValorMacarrao;
+        private Label lblValorBiscoito;
+        private Label lblValorFarofa;
+        private Label lblValorBolacha;
     }
 }

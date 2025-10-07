@@ -1,0 +1,12 @@
+# Ignorar arquivos temporários do Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
+*.pdb
+*.db
+*.cache
+*.exe
+*.dll

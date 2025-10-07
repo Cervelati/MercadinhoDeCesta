@@ -126,11 +126,23 @@ namespace MercadoCestas
 
         private void btnCheckout_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            var checkout = new Checkout();
-            checkout.lblValorTotal.Text = txtTotal.Text; // envia o valor
-            checkout.ShowDialog();
-            this.Show();
+            if (txtTotal.Text == "" || txtTotal.Text == "R$ 0,00")
+            {
+                MessageBox.Show("Escolha pelo menos uma cesta e adicione para ir ao checkout",
+                                "Informação",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
+            }
+            else
+            {
+                this.Hide();
+                
+                var checkout = new Checkout();
+                checkout.lblValorTotal.Text = txtTotal.Text; // envia o valor
+                checkout.ShowDialog();
+                txtTotal.Text = "";
+                this.Show();
+            }
         }
 
         private void button1_Click_1(object sender, EventArgs e)

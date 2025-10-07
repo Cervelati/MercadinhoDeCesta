@@ -214,7 +214,7 @@
             // 
             // btnPersonalizar
             // 
-            btnPersonalizar.BackColor = SystemColors.ControlLightLight;
+            btnPersonalizar.BackColor = Color.Chartreuse;
             btnPersonalizar.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnPersonalizar.Location = new Point(640, 366);
             btnPersonalizar.Name = "btnPersonalizar";
